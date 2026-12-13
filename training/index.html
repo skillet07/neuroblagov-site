@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обучение команды и совместное внедрение ИИ – Роман Благов</title>
+<meta name="description" content="Как команда учится собирать и менять ИИ-системы на своих заявках. Пример разбора PDF и сверки заказа с прайсом.">
+<meta name="theme-color" content="#faf9f6">
+<link rel="canonical" href="https://neuroblagov.com/training/">
+<link rel="icon" href="../assets/logo.svg">
+<link rel="preload" href="../fonts/TildaSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/TildaSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css"><script defer src="../app.js"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://neuroblagov.com/#roman",
+      "name": "Роман Благов",
+      "jobTitle": "Архитектор AI-систем",
+      "image": "https://neuroblagov.com/assets/roman.webp",
+      "url": "https://neuroblagov.com/",
+      "sameAs": [
+        "https://t.me/blagov369"
+      ],
+      "worksFor": {
+        "@id": "https://neuroblagov.com/#brand"
+      }
+    },
+    {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://neuroblagov.com/#brand",
+      "name": "НЕЙРОБЛАГОВ",
+      "url": "https://neuroblagov.com/",
+      "logo": "https://neuroblagov.com/assets/logo.svg",
+      "founder": {
+        "@id": "https://neuroblagov.com/#roman"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "url": "https://t.me/neuroblagov_bot?start=razbor_site",
+        "contactType": "Бесплатный онлайн-разбор"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://neuroblagov.com/#service0",
+      "url": "https://neuroblagov.com/training/",
+      "name": "Обучение команды разработке ИИ-систем",
+      "serviceType": "Обучение команды разработке ИИ-систем",
+      "description": "Сотрудники сами собирают инструмент и учатся его менять на новых заявках. Правила и код принадлежат компании.",
+      "provider": {
+        "@id": "https://neuroblagov.com/#brand"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://neuroblagov.com/training/#process"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://neuroblagov.com/#service1",
+      "url": "https://neuroblagov.com/training/",
+      "name": "Совместное внедрение ИИ-системы",
+      "serviceType": "Совместное внедрение ИИ-системы",
+      "description": "Вместе встраиваем инструмент в один процесс в CRM, 1С или мессенджере. Сравниваем показатель до и после.",
+      "provider": {
+        "@id": "https://neuroblagov.com/#brand"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://neuroblagov.com/training/#process"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://neuroblagov.com/training/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://neuroblagov.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Обучение команды",
+          "item": "https://neuroblagov.com/training/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://neuroblagov.com/training/#howto",
+      "name": "Как научить команду обрабатывать заявки с ИИ",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Разобрать входящий запрос",
+          "text": "Менеджер получает скан и уточнение в чате. ИИ собирает артикул, количество, единицы и срок. Сначала нужно понять, о каком количестве договорились."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Связать ИИ с прайсом и правилами остановки",
+          "text": "Программа ищет Ф-12 в Excel. При неизвестном артикуле, разных единицах без подтверждения или просьбе о скидке расчёт останавливается. Менеджер уточняет условия."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Сверить с закрытым заказом",
+          "text": "Я прошу сотрудника провести тот же заказ и сверить результат с отправленным КП. Если есть расхождение, ищем причину в артикуле, версии прайса или правиле округления."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Обновить правило и повторить расчёт",
+          "text": "Пришла следующая заявка на 600 штук. В новом прайсе 10 штук в коробке вместо 12. Сотрудник обновляет норму для Ф-12 и проверяет результат тем же инструментом."
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<a href="#main" class="skip">К содержанию</a>
+<header id="top"><div class="wrap">
+<a class="brand" href="../"><img src="../assets/logo.svg" width="40" height="29" alt="">НЕЙРОБЛАГОВ</a>
+<a class="sticky" href="https://t.me/neuroblagov_bot?start=razbor_site" hidden>Разбор за 20 мин ↗</a>
+<button class="menu" hidden aria-controls="sections" aria-expanded="false">Разделы <svg viewBox="0 0 18 12" width="17" height="12" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M0 2h18M0 10h18"/></svg></button>
+<nav id="sections" aria-label="Разделы сайта"><a href="../#systems">Системы</a><a href="../#architecture">Расчёт КП</a><a href="../training/" aria-current="page">Обучение</a><a href="../second-brain/">Второй мозг</a><a href="../#trust">Обо мне</a><a href="../#faq">Вопросы</a></nav>
+<a class="quick" href="#process">Разбор за 20 минут ↘</a></div></header>
+<main id="main">
+<section class="offer-intro"><div class="wrap"><div class="crumb"><a href="../">Главная</a> / Обучение команды</div>
+<div class="intro-grid"><div><h1>Обучение команды и совместное внедрение</h1><p class="lead">Поставщик сменил фасовку. Кто исправит расчёт до следующего заказа? Я учу сотрудников самим собирать и дорабатывать ИИ-системы. Каждый отдел убирает свою рутину без очереди к подрядчику или в ИТ-отдел.</p><a class="primary" href="#lesson">Пройти путь одной заявки ↓</a></div>
+<img src="../assets/tile-3d-team.webp" width="360" height="360" alt="" fetchpriority="high"></div></div></section><section id="lesson" class="dark"><div class="wrap"><h2>В PDF штуки, в чате коробки. Что отправлять клиенту?</h2>
+<p class="lead">На обучении берём заявку твоего отдела и закрытый заказ с фактическим КП. Здесь я показываю ход работы на учебных данных.</p>
+<div class="training"><div class="choices" role="group" aria-label="Шаги обучения"><button>1. Заявка</button><button>2. Правила</button><button>3. Сверка</button><button>4. Новый прайс</button></div>
+<div class="deck" aria-live="polite">
+<article class="exercise"><div><h3>Разобрать входящий запрос</h3><p>Менеджер получает скан и уточнение в чате. ИИ собирает артикул, количество, единицы и срок. Сначала нужно понять, о каком количестве договорились.</p></div>
+<div class="sheet"><small>Скан заявки · строка 7</small><blockquote>Ф-12 / плитка фас. / 576 шт. / 2 пал. / пт до 12</blockquote><small>Сообщение клиента</small><p>«Там 48 упак., вроде по 10. Успеете к пятнице до обеда?»</p><b>Проверить · 48 упаковок по 10 дают 480 штук, в PDF указано 576.</b></div></article>
+<article class="exercise"><div><h3>Связать ИИ с прайсом и правилами остановки</h3><p>Программа ищет Ф-12 в Excel. При неизвестном артикуле, разных единицах без подтверждения или просьбе о скидке расчёт останавливается. Менеджер уточняет условия.</p></div>
+<div class="sheet"><small>Прайс · редакция 1</small><h4>Ф-12 · 12 штук в упаковке</h4><p>На палете 24 упаковки. В чате клиент предположил другую фасовку.</p><details><summary>Открыть уточнение клиента</summary><p>«Подтверждаю 576 штук, по 12 в коробке. Нужно 48 коробок, две палеты».</p></details></div></article>
+<article class="exercise"><div><h3>Сверить с закрытым заказом</h3><p>Я прошу сотрудника провести тот же заказ и сверить результат с отправленным КП. Если есть расхождение, ищем причину в артикуле, версии прайса или правиле округления.</p></div>
+<div class="sheet"><small>Контрольная заявка · 576 шт.</small><table><thead><tr><th>Источник</th><th>Коробки</th><th>Палеты</th></tr></thead><tbody><tr><th>КП № 418</th><td id="expected-boxes">48</td><td id="expected-pallets">2</td></tr><tr><th>Инструмент</th><td id="actual-boxes">48</td><td id="actual-pallets">2</td></tr></tbody></table><b id="match">Фасовка и число палет совпадают.</b></div></article>
+<article class="exercise"><div><h3>Обновить правило и повторить расчёт</h3><p>Пришла следующая заявка на 600 штук. В новом прайсе 10 штук в коробке вместо 12. Сотрудник обновляет норму для Ф-12 и проверяет результат тем же инструментом.</p></div>
+<div class="sheet"><label for="packing">Ф-12 · выбери редакцию прайса</label><select id="packing"><option value="12">Прежняя · 12 штук</option><option value="10" selected>Новая · 10 штук</option></select>
+<p>Прежний расчёт · 50 коробок, 3 палеты.</p><b id="recalculated" role="status">600 штук · 60 коробок · 3 палеты</b><p>На палете по-прежнему 24 коробки. Сравни обе редакции перед отправкой КП.</p></div></article>
+</div></div></div></section>
+<section id="joint"><div class="wrap"><h2>Как будем работать?</h2><div class="offers">
+<article><h3>Обучение команды</h3><p>Сотрудники сами собирают инструмент под моим руководством. Разбираем их файлы и рабочие правила. Проверяем, что сотрудник может изменить настройку и повторить расчёт без меня.</p></article>
+<article><h3>Совместное внедрение</h3><p>Выбираем один процесс и вместе встраиваем его в CRM, 1С или мессенджер. Сравниваем показатель до и после. Передаю управление сотруднику, который пользуется системой каждый день.</p></article></div>
+<div class="owner-note"><h3>А если обученный сотрудник уйдёт?</h3><p>Правила и код принадлежат компании. Инструкции, контрольные заказы и сам инструмент храним в общей папке или репозитории компании. Другой сотрудник открывает последнюю версию и воспроизводит расчёт по инструкции.</p></div></div></section>
+<section class="tint"><div class="wrap"><h2>Как отделы применяют этот навык</h2><dl class="examples">
+<div><dt>Продажи</dt><dd>Находят в CRM сделки без следующего шага и назначают звонок.</dd></div>
+<div><dt>Скоринг заявок</dt><dd>Выносят срочный заказ с артикулом в начало очереди. Для остальных готовят вопросы.</dd></div>
+<div><dt>Бухгалтерия</dt><dd>Сверяет реквизиты входящего счёта с заказом и видит расхождения до оплаты.</dd></div>
+<div><dt>Поддержка</dt><dd>Находит срок возврата и ссылку на нужный пункт без звонка старшему смены.</dd></div></dl>
+<a class="next" href="../second-brain/">Подробнее о втором мозге компании</a></div></section>
+<section id="process"><div class="wrap">
+<h2>Что успеем за 20 минут</h2>
+<ol class="agenda"><li><b>0–5 мин</b>Покажешь один случай и одну цифру. Имя клиента можно скрыть.</li><li><b>5–15 мин</b>Найдём, где ждёт клиент или сотрудник. Выберем показатель для сравнения.</li><li><b>15–20 мин</b>Решим, что проверить первым. Если ИИ не нужен, я так и скажу.</li></ol>
+<div id="contact" class="split"><h3>С какой задачей разберёмся у тебя?</h3><div class="actions"><a class="primary" href="https://t.me/neuroblagov_bot?start=razbor_site">Записаться на бесплатный онлайн-разбор (20 мин) ↗</a>
+<small>Откроется бот в Telegram · бесплатно · онлайн · ответ в течение дня</small>
+<a href="https://t.me/blagov369">Или напиши мне лично в Telegram, если хочешь сначала обсудить свой файл</a></div></div>
+</div></section></main>
+
+<footer class="wrap">Роман Благов · НЕЙРОБЛАГОВ <a href="#top">Наверх ↑</a></footer>
+</body></html>

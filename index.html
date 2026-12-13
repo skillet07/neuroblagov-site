@@ -1,17 +1,15 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Роман Благов – Архитектор AI-систем для компаний с командой 5–50</title>
-  <meta name="description" content="Внедряю ИИ-системы и обучаю команды 5–50 человек строить их самостоятельно. Бесплатный 20-минутный онлайн-разбор узкого места бизнеса.">
-  <meta name="theme-color" content="#FAF9F6">
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ-системы для бизнеса – Роман Благов · НЕЙРОБЛАГОВ</title>
+<meta name="description" content="Учу команды из 5–50 человек строить ИИ-системы. Проверь расчёт КП на заявке и выбери, с чего начать в своей компании.">
+<meta name="theme-color" content="#faf9f6">
 <link rel="canonical" href="https://neuroblagov.com/">
-<link rel="icon" href="assets/logo.svg">
-<link rel="preload" href="fonts/TildaSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/TildaSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script defer src="app.js"></script>
+<link rel="icon" href="./assets/logo.svg">
+<link rel="preload" href="./fonts/TildaSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/TildaSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./styles.css"><script defer src="./app.js"></script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -20,11 +18,11 @@
       "@id": "https://neuroblagov.com/#roman",
       "name": "Роман Благов",
       "jobTitle": "Архитектор AI-систем",
+      "image": "https://neuroblagov.com/assets/roman.webp",
+      "url": "https://neuroblagov.com/",
       "sameAs": [
         "https://t.me/blagov369"
       ],
-      "image": "https://neuroblagov.com/assets/roman.webp",
-      "url": "https://neuroblagov.com/",
       "worksFor": {
         "@id": "https://neuroblagov.com/#brand"
       }
@@ -50,156 +48,47 @@
     {
       "@type": "Service",
       "@id": "https://neuroblagov.com/#service0",
+      "url": "https://neuroblagov.com/training/",
       "name": "Обучение команды разработке ИИ-систем",
+      "serviceType": "Обучение команды разработке ИИ-систем",
+      "description": "Сотрудники сами собирают инструмент и учатся его менять на новых заявках. Правила и код принадлежат компании.",
       "provider": {
         "@id": "https://neuroblagov.com/#brand"
       },
-      "serviceType": "Обучение команды разработке ИИ-систем",
       "availableChannel": {
         "@type": "ServiceChannel",
-        "serviceUrl": "https://neuroblagov.com/#contact"
-      },
-      "url": "https://neuroblagov.com/#training",
-      "description": "Я учу сотрудников самим собирать и дорабатывать ИИ-системы под свои процессы. Если завтра поменяется прайс, отдел продаж сам обновит правило. Ему не придётся ждать подрядчика или места в очереди ИТ-отдела."
+        "serviceUrl": "https://neuroblagov.com/training/#process"
+      }
     },
     {
       "@type": "Service",
       "@id": "https://neuroblagov.com/#service1",
+      "url": "https://neuroblagov.com/training/",
       "name": "Совместное внедрение ИИ-системы",
+      "serviceType": "Совместное внедрение ИИ-системы",
+      "description": "Вместе встраиваем инструмент в один процесс в CRM, 1С или мессенджере. Сравниваем показатель до и после.",
       "provider": {
         "@id": "https://neuroblagov.com/#brand"
       },
-      "serviceType": "Совместное внедрение ИИ-системы",
       "availableChannel": {
         "@type": "ServiceChannel",
-        "serviceUrl": "https://neuroblagov.com/#contact"
-      },
-      "url": "https://neuroblagov.com/#joint",
-      "description": "Вместе с командой встраиваю инструмент в CRM, 1С или мессенджер. Сверяем показатель до и после."
+        "serviceUrl": "https://neuroblagov.com/training/#process"
+      }
     },
     {
       "@type": "Service",
       "@id": "https://neuroblagov.com/#service2",
+      "url": "https://neuroblagov.com/second-brain/",
       "name": "Второй мозг компании",
+      "serviceType": "Второй мозг компании",
+      "description": "Правила и договорённости в чате или CRM со ссылкой на действующий источник. Второй мозг можно запустить после первых ИИ-систем команды или сразу, если решения держатся на одном человеке.",
       "provider": {
         "@id": "https://neuroblagov.com/#brand"
       },
-      "serviceType": "Второй мозг компании",
       "availableChannel": {
         "@type": "ServiceChannel",
-        "serviceUrl": "https://neuroblagov.com/#contact"
-      },
-      "url": "https://neuroblagov.com/#brain",
-      "description": "Пока скидки помнишь только ты, а об особой отгрузке знает один менеджер, любой выходной может задержать сделку. Я собираю эти решения там, где команда сможет найти их без звонка тебе."
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://neuroblagov.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Нужно уметь программировать?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Нет. Сотрудник объясняет правило обычными словами, а ИИ помогает собрать инструмент. Сказать «если нет адреса, спроси его» проще, чем написать сложную формулу в Excel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "А если ИИ ошибётся в расчёте и испортит учёт?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ИИ может неверно прочитать письмо или PDF. Поэтому он выделяет поля, программа считает по прайсу, а менеджер проверяет спорные позиции до записи в учёт."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Вдруг команда опять всё бросит?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Я сажусь рядом с тем, кто каждый день проводит заказ. Он сам собирает инструмент в привычной CRM. На следующей заявке смотрим, какой шаг всё ещё приходится дублировать."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Придётся сокращать людей и менять весь бизнес?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Нет. Начнём с одной операции. Если менеджеру больше не нужно переносить строки из файла, у него появляется время ответить следующему клиенту. Проверим, сколько заказов команда успевает обработать за смену."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Как защитить данные клиентов?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Требования к размещению и безопасности данных обсуждаем на разборе."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Есть смысл приходить, если прошлое внедрение не прижилось?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Да. Я попрошу показать, на каком шаге сотрудник возвращается в таблицу или чат. Проверим, чего ему не хватает и где он вводит данные дважды."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Что подготовить к разбору на 20 минут?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Один случай и одну цифру. Сколько минут заняло последнее КП, сколько заказов прошло через новую систему за неделю или сколько раз за день команда спросила тебя об одном и том же. Выбери свой пример."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Какие решения остаются у команды?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Сотрудник утверждает правила и проверяет результат. Если не хватает данных, клиент торгуется, просит скидку или меняет условия, система останавливает расчёт. Менеджер уточняет детали и решает, что предложить клиенту."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Нужно менять CRM или учётную систему?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Нет. Первый шаг я делаю в привычном инструменте команды. Смотрим, где сотрудник получает заявку и где ему удобнее проверить результат."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://neuroblagov.com/#training",
-      "name": "Как сотрудник собирает и дорабатывает ИИ-систему",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Записать правила",
-          "text": "На обучении берём прошлый заказ. Для кухонной подсветки по правилу из расчёта нужен один блок питания на каждые 5 м. Длину по уровням уточняет менеджер."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Собрать инструмент",
-          "text": "Сотрудник связывает поле длины с формулой. Код делит длину на 5 и округляет вверх. Так даже для неполных пяти метров в расчёт попадёт целый блок питания."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Сверить прошлый заказ",
-          "text": "В архивном черновике КП для кухни на 14,1 м подсветки указаны 3 блока питания. Инструмент делит 14,1 на 5 и округляет 2,82 вверх до 3. Сравниваем с документом."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Повторить на следующей заявке",
-          "text": "Сотрудник вводит в тот же инструмент длину подсветки для следующей кухни. На 15,0 м нужны 3 блока питания. Клиент добавляет полметра. Теперь 15,5 м делим на 5 и округляем 3,1 вверх. Нужны 4 блока питания."
-        }
-      ]
+        "serviceUrl": "https://neuroblagov.com/second-brain/#process"
+      }
     },
     {
       "@type": "ItemList",
@@ -208,170 +97,181 @@
       "itemListElement": [
         {
           "@type": "ListItem",
+          "url": "https://neuroblagov.com/#system-kp",
           "position": 1,
-          "name": "Авто-КП по прайсу и эскизам",
-          "description": "Из чертежа в готовое предложение. Клиент прислал ТЗ в мессенджер. Менеджер видит расчёт и спорные позиции. Для типового заказа цель – проверить их и отправить КП в тот же час. ИИ читает параметры из PDF или эскиза. Программа берёт нормы и тарифы из действующего Excel-прайса, считает по формулам и отмечает, какие условия нужно уточнить."
+          "name": "Авто-КП по прайсу и эскизу",
+          "description": "В PDF плитка идёт в штуках, в прайсе – коробками. ИИ находит артикул и фасовку. Программа считает доставку, а спорные строки оставляет менеджеру."
         },
         {
           "@type": "ListItem",
+          "url": "https://neuroblagov.com/#system-call",
           "position": 2,
           "name": "Бот для созвонов и Live Call Copilot",
-          "description": "Кто и к какому сроку подтвердит отгрузку? Клиент попросил принять груз ночью. После встречи в CRM у логиста есть задача со сроком, а у менеджера – напоминание вернуться с ответом. На звонке в Zoom или Google Meet Live Call Copilot подсказывает вопросы по сценарию. Бот разделяет реплики по спикерам, фиксирует возражения, договорённости и задачи для CRM."
+          "description": "В Zoom или Meet я вижу подсказки по поставке. Для IP-телефонии можно загрузить запись разговора. После звонка в CRM остаются возражения, задачи, ответственные и сроки."
         },
         {
           "@type": "ListItem",
+          "url": "https://neuroblagov.com/#system-research",
           "position": 3,
-          "name": "Парсинг рынка и досье перед встречей",
-          "description": "С чем идти к директору по закупкам? Перед выходом в новый регион у отдела есть таблица конкурентов, изменения в их прайсах и досье на крупного покупателя со ссылками на источники. Система собирает компании из открытых каталогов, сверяет сайты и прайсы. В досье разделяет подтверждённые факты и вопросы к тому, кто принимает решение."
+          "name": "Досье перед встречей",
+          "description": "Перед встречей с директором по закупкам система сверяет каталоги и прайсы конкурентов. В досье факты идут со ссылками. Отдельно видны вопросы для переговоров."
         },
         {
           "@type": "ListItem",
+          "url": "https://neuroblagov.com/#system-memory",
           "position": 4,
           "name": "Второй мозг компании",
-          "description": "Можно отгрузить после 22:00? Закупщик пишет вопрос в рабочий чат. Получает ответ со ссылкой на правило и видит, кто может согласовать исключение. Тебе звонить не пришлось. Я связываю решения отдела, прайсы, протоколы и переписку. Если для клиента действуют особые условия, сотрудник видит договорённость и дату, когда её подтвердили."
+          "description": "Менеджер спрашивает в чате, действует ли прошлогодняя скидка. В ответе видны актуальное правило, дата и статус исключения для этой сделки."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neuroblagov.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужно ли уметь программировать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Сотрудник объясняет рабочее правило своими словами. Я показываю, как с ИИ собрать инструмент и проверить его на знакомой задаче."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "А если ИИ ошибётся в расчёте и испортит учёт?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ИИ может неверно прочитать файл. Поэтому формулы считает программа по твоему прайсу. Если единицы не сходятся, расчёт останавливается. Спорные строки проверяет менеджер до записи в учёт."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть смысл приходить, если прошлое внедрение не прижилось?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Покажи, на каком шаге сотрудник возвращается в чат или таблицу. Проверим, что приходится делать дважды и как убрать лишний шаг."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Придётся менять CRM, 1С или сокращать людей?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Начнём с одной операции в привычном инструменте. Например, менеджер сможет заняться следующим клиентом, пока программа собирает черновик."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как защищены данные клиентов и прайсы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "На разборе до запуска фиксируем, какие данные можно передавать в систему, кому нужен доступ и какие требования к размещению действуют в твоей компании."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что подготовить к 20-минутному разбору?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Один случай и одну цифру. Например, последнюю заявку и время до отправки КП. Можно показать экран, скрыть имя клиента и не передавать файлы."
+          }
         }
       ]
     }
   ]
 }</script>
-</head>
-<body>
-<a class="skip" href="#main">К содержанию</a>
-<header id="top"><div class="reading" aria-hidden="true"></div><div class="wrap"><a class="brand" href="#top"><img decoding="async" src="assets/logo.svg" width="44" height="32" alt="">НЕЙРОБЛАГОВ</a>
-<div class="mobile-links" hidden><a href="#training">Обучение</a><a href="#brain">Второй мозг</a><button type="button" aria-expanded="false" aria-controls="sections">Все разделы<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
-<nav id="sections" aria-label="Разделы сайта"><a href="#systems">Системы</a><a href="#ai-value">Что даёт ИИ</a><a href="#training">Обучение</a><a href="#brain">Второй мозг</a><a href="#paths">Подход</a><a href="#situations">Ситуации</a><a href="#architecture">Расчёт КП</a><a href="#process">Разбор</a><a href="#trust">Обо мне</a><a href="#faq">Вопросы</a></nav>
-<a class="quick" href="#contact">Разбор за 20 минут ↘</a></div></header>
+</head><body>
+<a href="#main" class="skip">К содержанию</a>
+<header id="top"><div class="wrap">
+<a class="brand" href="./"><img src="./assets/logo.svg" width="40" height="29" alt="">НЕЙРОБЛАГОВ</a>
+<a class="sticky" href="https://t.me/neuroblagov_bot?start=razbor_site" hidden>Разбор за 20 мин ↗</a>
+<button class="menu" hidden aria-controls="sections" aria-expanded="false">Разделы <svg viewBox="0 0 18 12" width="17" height="12" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M0 2h18M0 10h18"/></svg></button>
+<nav id="sections" aria-label="Разделы сайта"><a href="#systems">Системы</a><a href="#architecture">Расчёт КП</a><a href="./training/">Обучение</a><a href="./second-brain/">Второй мозг</a><a href="#trust">Обо мне</a><a href="#faq">Вопросы</a></nav>
+<a class="quick" href="#process">Разбор за 20 минут ↘</a></div></header>
 <main id="main">
 <section class="hero"><div class="wrap split">
-<div class="intro"><h1>ИИ-системы, которые строит твоя команда</h1>
-<p>Я Роман Благов. Работаю с собственниками компаний, где в команде 5–50 человек. Учу сотрудников самим собирать и менять инструменты без очереди к подрядчику.</p>
-<div class="actions"><a class="primary" href="https://t.me/neuroblagov_bot?start=razbor_site">Записаться на бесплатный онлайн-разбор (20 мин)<svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
-<small>Бесплатно · онлайн · ответ в течение дня</small>
-<a href="https://t.me/blagov369">Или напиши мне напрямую в Telegram</a></div></div>
-<div class="scene"><img src="assets/hero-3d-pipeline.webp" width="1280" height="720" fetchpriority="high" decoding="async" alt="Из сообщения клиента программа собирает коммерческое предложение">
-<span class="tag request">Заявка</span>
-<span class="tag engine">ИИ-система</span>
-<span class="tag proposal">Коммерческое предложение</span>
-</div></div>
-<div class="wrap stages"><a href="#process"><img src="assets/tile-3d-audit.webp" width="360" height="360" decoding="async" alt=""><h2>Разбор за 20 минут</h2><p>Находим, где теряется время, и выбираем показатель на твоих цифрах.</p><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a><a href="#training"><img src="assets/tile-3d-team.webp" width="360" height="360" decoding="async" alt=""><h2>Обучение команды</h2><p>Отдел сам собирает ИИ-систему под свою задачу и меняет её, когда меняются правила.</p><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a><a href="#brain"><img src="assets/tile-3d-brain.webp" width="360" height="360" decoding="async" alt=""><h2>Второй мозг компании</h2><p>Собираем правила и решения, чтобы команда находила ответы без тебя.</p><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div></section>
-<section id="systems"><div class="wrap"><h2>4 рабочие бизнес-системы</h2>
-<p>Клиент прислал чертёж. Через час он перезвонит. Покажу на примерах, с чем менеджер подойдёт к разговору и что останется у команды после звонка.</p>
-<div class="windows"><article class="window" id="system-kp">
-<h3>Авто-КП по прайсу и эскизам</h3>
-<div class="choices" role="group" aria-label="Авто-КП по прайсу и эскизам"><button>Результат</button><button>Что внутри</button></div>
-<div class="deck" aria-live="polite">
-<div class="outcome"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="12" width="112" height="60" rx="6"/><path d="M4 32h112M4 52h112M75 12v60M14 23h39m-39 19h27m-27 20h35"/><path class="hot" d="M86 42l6 6 13-14M86 62h16"/></svg><b>Из чертежа в готовое предложение.</b><p>Клиент прислал ТЗ в мессенджер. Менеджер видит расчёт и спорные позиции. Для типового заказа цель – проверить их и отправить КП в тот же час.</p></div>
-<div class="inside"><p>ИИ читает параметры из PDF или эскиза. Программа берёт нормы и тарифы из действующего Excel-прайса, считает по формулам и отмечает, какие условия нужно уточнить.</p></div></div>
-<details class="example"><summary class="preview">Посмотреть пример результата</summary>
-<div class="document"><small>Пример · Авто-КП по прайсу и эскизам</small><h3>Коммерческое предложение № 418</h3><dl class="evidence">
-<dt>Учебная заявка</dt><dd>«Нужно 48 коробок. Казань, ул. Складская, 14, дневная доставка»</dd>
-<dt>Что извлёк ИИ</dt><dd>48 коробок · Казань, ул. Складская, 14 · дневная доставка</dd>
-<dt>Действующий учебный прайс</dt><dd>Казань · дневная доставка · 24 коробки на палете · 12 ед. за палету</dd>
-<dt>Формула</dt><dd>48 делим на 24 и округляем вверх. Получаем 2 палеты. Умножаем 2 на 12 – итого 24 ед.</dd></dl><table><tbody><tr><th>Коробки</th><td data-n>48</td></tr><tr><th>Палеты по 24 коробки</th><td data-pallets>2</td></tr><tr><th>Тариф за палету</th><td>12 ед.</td></tr></tbody><tfoot><tr><th>Доставка</th><td data-total>24 ед.</td></tr></tfoot></table><small>Учебный расчёт в условных единицах</small><label><input type="checkbox"> Я сверил количество, адрес и дневное окно с заявкой, а норму и тариф – с прайсом</label><p class="decision" data-done="Условия проверены. Можно отправить КП.">Черновик КП на проверке у менеджера.</p></div></details></article>
-<article class="window" id="system-call">
-<h3>Бот для созвонов и Live Call Copilot</h3>
-<div class="choices" role="group" aria-label="Бот для созвонов и Live Call Copilot"><button>Результат</button><button>Что внутри</button></div>
-<div class="deck" aria-live="polite">
-<div class="outcome"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="hot" d="M5 38v8"/><path class="hot" d="M10 34v16"/><path class="hot" d="M15 36v12"/><path class="hot" d="M20 26v32"/><path class="hot" d="M25 18v48"/><path class="hot" d="M30 30v24"/><path class="hot" d="M35 34v16"/><path class="hot" d="M40 14v56"/><path class="hot" d="M45 8v68"/><path class="hot" d="M50 23v38"/><path class="hot" d="M55 30v24"/><path class="hot" d="M60 36v12"/><path class="hot" d="M65 32v20"/><path class="hot" d="M70 22v40"/><path class="hot" d="M75 14v56"/><path class="hot" d="M80 22v40"/><path class="hot" d="M85 32v20"/><path class="hot" d="M90 30v24"/><path class="hot" d="M95 20v44"/><path class="hot" d="M100 32v20"/><path class="hot" d="M105 35v14"/><path class="hot" d="M110 32v20"/><path class="hot" d="M115 37v10"/></svg><b>Кто и к какому сроку подтвердит отгрузку?</b><p>Клиент попросил принять груз ночью. После встречи в CRM у логиста есть задача со сроком, а у менеджера – напоминание вернуться с ответом.</p></div>
-<div class="inside"><p>На звонке в Zoom или Google Meet Live Call Copilot подсказывает вопросы по сценарию. Бот разделяет реплики по спикерам, фиксирует возражения, договорённости и задачи для CRM.</p></div></div>
-<details class="example"><summary class="preview">Посмотреть пример результата</summary>
-<div class="document"><small>Пример · Бот для созвонов и Live Call Copilot</small><h3>Протокол переговоров</h3><p>Заявка № 418 · Google Meet · 12 декабря</p><details><summary>Открыть реплики встречи</summary><p>Клиент, 10:14 · «Днём ворота заняты. Можно после десяти вечера?»</p><p>Менеджер, 10:15 · «Проверю с логистом и до двух вернусь с ответом».</p></details><h4>Задачи в CRM на 12 декабря</h4><label><input type="checkbox"> До 13:00 · Логист подтверждает ночное окно и тариф</label><label><input type="checkbox"> До 14:00 · Менеджер согласует условия с клиентом</label><p class="decision" data-done="Обе задачи отмечены. Встречу можно закрыть.">Договорённость открыта</p></div></details></article>
-<article class="window" id="system-research">
-<h3>Парсинг рынка и досье перед встречей</h3>
-<div class="choices" role="group" aria-label="Парсинг рынка и досье перед встречей"><button>Результат</button><button>Что внутри</button></div>
-<div class="deck" aria-live="polite">
-<div class="outcome"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2"><circle cx="47" cy="35" r="29"/><path d="M68 56l25 23" stroke-width="6"/><path class="hot" d="M29 40l13-14 11 12 13-16"/></svg><b>С чем идти к директору по закупкам?</b><p>Перед выходом в новый регион у отдела есть таблица конкурентов, изменения в их прайсах и досье на крупного покупателя со ссылками на источники.</p></div>
-<div class="inside"><p>Система собирает компании из открытых каталогов, сверяет сайты и прайсы. В досье разделяет подтверждённые факты и вопросы к тому, кто принимает решение.</p></div></div>
-<details class="example"><summary class="preview">Посмотреть пример результата</summary>
-<div class="document"><small>Пример · Парсинг рынка и досье перед встречей</small><h3>Досье перед встречей</h3><p>Региональный дистрибьютор · Казань</p><dl><dt>Профиль</dt><dd>Оптовые поставки стройматериалов, два склада. <a href="#catalog-source">Каталог</a></dd><dt>С кем встреча</dt><dd>Директор по закупкам. Полномочия по смене перевозчика нужно уточнить.</dd><dt>Сигнал рынка</dt><dd>В декабрьском прайсе конкурента появилось условие «Разгрузка после 22:00 по согласованию». <a href="#offer-source">Сравнение прайсов</a></dd></dl><h4>Вопросы для встречи</h4><p>На каком складе чаще приходится ждать свободные ворота? Ночная разгрузка выделена в отдельную услугу? Есть ли за неё доплата?</p><details id="catalog-source"><summary>Выдержка из каталога</summary><p>Раздел «Оптовые поставщики» · Строительные материалы. Приёмка на двух складах в Казани.</p></details><details id="offer-source"><summary>Изменения в прайсе конкурента</summary><p>В ноябрьской версии указан дневной тариф. В декабрьской добавилась строка «Разгрузка после 22:00 по согласованию».</p></details></div></details></article>
-<article class="window" id="system-memory">
-<h3>Второй мозг компании</h3>
-<div class="choices" role="group" aria-label="Второй мозг компании"><button>Результат</button><button>Что внутри</button></div>
-<div class="deck" aria-live="polite">
-<div class="outcome"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 17L60 42 100 17M20 67L60 42 100 67M60 42V8"/><circle cx="20" cy="17" r="5"/><circle cx="100" cy="17" r="5"/><circle cx="20" cy="67" r="5"/><circle cx="100" cy="67" r="5"/><circle cx="60" cy="8" r="5"/><circle class="hot" cx="60" cy="42" r="11" fill="#382922"/></svg><b>Можно отгрузить после 22:00?</b><p>Закупщик пишет вопрос в рабочий чат. Получает ответ со ссылкой на правило и видит, кто может согласовать исключение. Тебе звонить не пришлось.</p></div>
-<div class="inside"><p>Я связываю решения отдела, прайсы, протоколы и переписку. Если для клиента действуют особые условия, сотрудник видит договорённость и дату, когда её подтвердили.</p></div></div>
-<details class="example"><summary class="preview">Посмотреть пример результата</summary>
-<div class="document"><small>Пример · Второй мозг компании</small><h3>Ответ в чате отдела</h3><p class="question">Можно отправить груз по заявке № 418 после 22:00 с обычной скидкой?</p><p>Сначала согласуй окно с дежурным логистом. Дневная скидка на ночную разгрузку не распространяется. Другие условия утверждает руководитель продаж.</p><p class="exception"><b>Исключение по заявке № 418 не согласовано.</b></p><p>Действует с 1 декабря · актуальная редакция</p><a href="#rule-source">Открыть правило отгрузки · пункт 4</a><details id="rule-source"><summary>Регламент склада · действующая редакция от 1 декабря</summary><p>Пункт 4. Для отгрузки после 22:00 логист подтверждает свободное окно и ночной тариф. Перенос скидки требует отдельного согласования с руководителем продаж.</p></details></div></details></article>
+<div><h1>ИИ-системы, которые строит твоя команда</h1>
+<p>Клиент уходит, пока менеджер считает КП? Я Роман Благов. Учу сотрудников в компаниях с командой 5–50 человек самим собирать ИИ-системы и менять правила.</p>
+<div class="actions"><a class="primary" href="https://t.me/neuroblagov_bot?start=razbor_site">Записаться на бесплатный онлайн-разбор (20 мин) ↗</a>
+<small>Откроется бот в Telegram · бесплатно · онлайн · ответ в течение дня</small>
+<a href="https://t.me/blagov369">Или напиши мне лично в Telegram, если хочешь сначала обсудить свой файл</a></div></div>
+<div class="scene"><img src="assets/hero-3d-pipeline.webp" width="1344" height="756" fetchpriority="high" alt="Из заявки в черновик коммерческого предложения">
+<span class="tag request">Заявка</span><span class="tag engine">ИИ-система</span><span class="tag proposal">Черновик КП · на проверке</span></div></div>
+<div class="wrap stages"><a href="./training/"><img src="assets/tile-3d-team.webp" width="360" height="360" alt=""><h2>Обучение команды</h2><p>Отдел сам собирает и меняет ИИ-системы под свои задачи.</p><b>Подробнее</b></a><a href="./second-brain/"><img src="assets/tile-3d-brain.webp" width="360" height="360" alt=""><h2>Второй мозг компании</h2><p>Правила и договорённости в рабочем чате. Команда отвечает без звонка тебе.</p><b>Подробнее</b></a><a href="#architecture"><img src="assets/tile-3d-audit.webp" width="360" height="360" alt=""><h2>Расчёт КП вживую</h2><p>Проверь на заявке, где считает программа, а где подключается менеджер.</p><b>Попробовать ↓</b></a></div></section>
+<section id="systems" class="dark"><div class="wrap"><h2>4 рабочие бизнес-системы</h2>
+<div class="windows"><article class="window" id="system-kp"><div class="window-head"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="12" width="112" height="60" rx="6"/><path d="M4 32h112M4 52h112M75 12v60M14 23h39m-39 19h27m-27 20h35"/><path class="hot" d="M86 42l6 6 13-14M86 62h16"/></svg><h3>Авто-КП по прайсу и эскизу</h3></div>
+<p>В PDF плитка идёт в штуках, в прайсе – коробками. ИИ находит артикул и фасовку.</p><p>Программа считает доставку, а спорные строки оставляет менеджеру.</p>
+<details class="example"><summary class="preview">Посмотреть пример результата</summary><div class="document"><small>Учебный пример · Авто-КП по прайсу и эскизу</small><h3>Коммерческое предложение № 418</h3>
+<dl><dt>Заявка в PDF</dt><dd>Плитка фасадная Ф-12 · 576 шт. · Казань, ул. Складская, 14 · доставка днём.</dd>
+<dt>Уточнение в чате</dt><dd>«Да, нужны 48 коробок по 12 штук».</dd>
+<dt>Строка учебного прайса</dt><dd>Ф-12 · 12 шт. в коробке · 24 коробки на палете · Казань, дневной тариф 12 ед. за палету.</dd>
+<dt>Что извлёк ИИ</dt><dd>Ф-12, 576 штук, 48 коробок. Адрес и дневное окно указаны.</dd>
+<dt>Проверка по формуле</dt><dd>576 делим на 12 – получаем 48 коробок. Делим на 24 и округляем вверх. Две палеты по 12 ед. – всего 24 ед.</dd></dl><table><tbody><tr><th>Плитка фасадная · Ф-12</th><td><span data-n>48</span> <span data-box>коробок</span></td></tr>
+<tr><th>Фасовка</th><td>12 шт. в коробке</td></tr>
+<tr><th>Доставка · 24 коробки на палете</th><td data-pallets>2 палеты</td></tr>
+<tr><th>Тариф за палету</th><td>12 ед.</td></tr></tbody>
+<tfoot><tr><th>Итого за доставку</th><td >24 ед.</td></tr></tfoot></table><small>В условных единицах показана только доставка.</small><label><input type="checkbox"> Я сверил артикул, фасовку, количество, маршрут и тариф с заявкой и прайсом</label><p class="decision" data-done="Проверено. Можно отправить КП.">Черновик КП на проверке у менеджера.</p></div></details></article>
+<article class="window" id="system-call"><div class="window-head"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="hot" d="M5 38v8"/><path class="hot" d="M10 34v16"/><path class="hot" d="M15 36v12"/><path class="hot" d="M20 26v32"/><path class="hot" d="M25 18v48"/><path class="hot" d="M30 30v24"/><path class="hot" d="M35 34v16"/><path class="hot" d="M40 14v56"/><path class="hot" d="M45 8v68"/><path class="hot" d="M50 23v38"/><path class="hot" d="M55 30v24"/><path class="hot" d="M60 36v12"/><path class="hot" d="M65 32v20"/><path class="hot" d="M70 22v40"/><path class="hot" d="M75 14v56"/><path class="hot" d="M80 22v40"/><path class="hot" d="M85 32v20"/><path class="hot" d="M90 30v24"/><path class="hot" d="M95 20v44"/><path class="hot" d="M100 32v20"/><path class="hot" d="M105 35v14"/><path class="hot" d="M110 32v20"/><path class="hot" d="M115 37v10"/></svg><h3>Бот для созвонов и Live Call Copilot</h3></div>
+<p>В Zoom или Meet я вижу подсказки по поставке. Для IP-телефонии можно загрузить запись разговора.</p><p>После звонка в CRM остаются возражения, задачи, ответственные и сроки.</p>
+<details class="example"><summary class="preview">Посмотреть пример результата</summary><div class="document"><small>Учебный пример · Бот для созвонов и Live Call Copilot</small><h3>Протокол переговоров по поставке</h3><p>Google Meet · 12 декабря</p><details><summary>Посмотреть реплики</summary><p>Закупщик · «Мы не примем всю партию до инвентаризации».</p><p>Менеджер · «Проверю, можно ли разделить отгрузку, и вернусь к двум».</p></details>
+<h4>Возражение</h4><p>Склад клиента не готов принять всю партию. Нужно согласовать два рейса.</p><h4>Задачи в CRM на 12 декабря</h4><label><input type="checkbox"> До 13:00 · Логист подтверждает даты двух рейсов.</label><label><input type="checkbox"> До 14:00 · Менеджер согласует график с закупщиком.</label><p class="decision" data-done="Обе задачи отмечены.">Ожидаем подтверждения.</p></div></details></article>
+<article class="window" id="system-research"><div class="window-head"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2"><circle cx="47" cy="35" r="29"/><path d="M68 56l25 23" stroke-width="6"/><path class="hot" d="M29 40l13-14 11 12 13-16"/></svg><h3>Досье перед встречей</h3></div>
+<p>Перед встречей с директором по закупкам система сверяет каталоги и прайсы конкурентов.</p><p>В досье факты идут со ссылками. Отдельно видны вопросы для переговоров.</p>
+<details class="example"><summary class="preview">Посмотреть пример результата</summary><div class="document"><small>Учебный пример · Досье перед встречей</small><h3>Досье на дистрибьютора</h3><dl><dt>Профиль</dt><dd>Поставки стройматериалов в Казани. Два склада. <a href="#catalog-source">Каталог</a></dd><dt>С кем встреча</dt><dd>Директор по закупкам. Кто утверждает нового поставщика, ещё предстоит узнать.</dd><dt>Изменения на рынке</dt><dd>В декабрьском прайсе конкурента появилась строка «Образцы плитки по запросу». <a href="#offer-source">Сравнение прайсов</a></dd></dl><h4>Вопросы для встречи</h4><p>Какие образцы нужны для отбора? Кто сравнивает партии и утверждает поставщика?</p><details id="catalog-source"><summary>Выдержка из каталога</summary><p>Оптовая торговля стройматериалами · Казань · два склада.</p></details><details id="offer-source"><summary>Прайсы за два месяца</summary><p>Ноябрь – перечень коллекций. Декабрь – перечень коллекций и новая строка «Образцы плитки по запросу».</p></details></div></details></article>
+<article class="window" id="system-memory"><div class="window-head"><svg aria-hidden="true" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 17L60 42 100 17M20 67L60 42 100 67M60 42V8"/><circle cx="20" cy="17" r="5"/><circle cx="100" cy="17" r="5"/><circle cx="20" cy="67" r="5"/><circle cx="100" cy="67" r="5"/><circle cx="60" cy="8" r="5"/><circle class="hot" cx="60" cy="42" r="11" fill="#382922"/></svg><h3>Второй мозг компании</h3></div>
+<p>Менеджер спрашивает в чате, действует ли прошлогодняя скидка.</p><p>В ответе видны актуальное правило, дата и статус исключения для этой сделки.</p><a class="more" href="./second-brain/">Подробнее о втором мозге</a>
+<details class="example"><summary class="preview">Посмотреть пример результата</summary><div class="document"><small>Учебный пример · Второй мозг компании</small><h3>Ответ в чате продаж</h3><p class="bubble ask">Можно перенести прошлогоднюю скидку на заказ № 418?</p><p class="bubble">Нет. Скидка относилась только к прошлой поставке. Новое исключение утверждает руководитель продаж.</p><p class="decision">Исключение по заявке № 418 не согласовано.</p><a href="#rule-source">Открыть правило скидок · пункт 4</a><details id="rule-source"><summary>Актуальная редакция · действует с 1 декабря</summary><p>Пункт 4. Скидка привязана к одной поставке. Для следующего заказа нужно отдельное решение руководителя продаж.</p></details></div></details></article>
 </div></div></section>
-<section id="ai-value"><div class="wrap"><h2>Что даёт ИИ каждому в компании?</h2>
-<p class="lead">Допустим, клиент прислал заказ в PDF. К вечеру он ждёт КП. Вот как меняется работа трёх человек, даже если вчера никто из них не пользовался ИИ.</p>
-<div class="roles split"><div class="choices"><button>Я собственник</button><button>Я руковожу отделом</button><button>Я работаю с заявками</button></div>
-<div class="deck" aria-live="polite">
-<article><h3>Собственник видит, где застрял заказ</h3><p>Ты открываешь сводку. Продажи подготовили расчёт, склад ещё не подтвердил отгрузку. Видно, кому задать вопрос. Условия обычной доставки команда берёт из базы без звонка тебе.</p><b>Клиент получает КП быстрее, потому что типовая заявка больше не ждёт твоего согласования.</b></article>
-<article><h3>Руководитель видит обещания и сроки</h3><p>В CRM видно, что клиенту обещали ответ до 14:00, а в сделке ещё нет подтверждения склада. Руководитель открывает сразу эту сделку, без обхода таблиц и переписок.</p><b>Новичок видит рядом с задачей, у кого запросить подтверждение и на какое правило сослаться.</b></article>
-<article><h3>Сотрудник перестаёт перепечатывать заказ</h3><p>Менеджер пишет «Собери позиции из PDF и найди, чего не хватает для доставки». Закупщик видит, что нужно уточнить, бухгалтер сверяет реквизиты счёта. Строки из писем и чатов уже собраны в таблицу.</p><b>Чтобы начать, достаточно описать задачу по-русски и сверить результат с оригиналом.</b></article>
-</div></div>
-<div class="doubts split"><h3>Что обычно останавливает перед первым запуском?</h3><div><details><summary>Нужно уметь программировать?</summary><p>Нет. Сотрудник объясняет правило обычными словами, а ИИ помогает собрать инструмент. Сказать «если нет адреса, спроси его» проще, чем написать сложную формулу в Excel.</p></details><details><summary>А если ИИ ошибётся в расчёте и испортит учёт?</summary><p>ИИ может неверно прочитать письмо или PDF. Поэтому он выделяет поля, программа считает по прайсу, а менеджер проверяет спорные позиции до записи в учёт.</p></details><details><summary>Вдруг команда опять всё бросит?</summary><p>Я сажусь рядом с тем, кто каждый день проводит заказ. Он сам собирает инструмент в привычной CRM. На следующей заявке смотрим, какой шаг всё ещё приходится дублировать.</p></details><details><summary>Придётся сокращать людей и менять весь бизнес?</summary><p>Нет. Начнём с одной операции. Если менеджеру больше не нужно переносить строки из файла, у него появляется время ответить следующему клиенту. Проверим, сколько заказов команда успевает обработать за смену.</p></details><details><summary>Как защитить данные клиентов?</summary><p>Требования к размещению и безопасности данных обсуждаем на разборе.</p></details></div></div></div></section>
-<section id="paths"><div class="wrap">
-<h2>Кто будет менять твою систему, когда я уйду?</h2>
-<p>Допустим, поставщик прислал новый прайс. Теперь на палету помещается 24 коробки вместо 20. Клиенту нужно 48. Кто поменяет правило, пока менеджер готовит КП?</p>
-<div class="routes">
-<div><div><h3>Подрядчик</h3><div class="track" aria-hidden="true"><i></i></div><small>Ждём согласования</small></div><span>Менеджер объясняет, что изменилось. Подрядчик правит норму.</span><b>Ждём ответа. Если исполнитель сменился, вводим нового в курс дела.</b></div>
-<div><div><h3>Своя ИТ-команда</h3><div class="track" aria-hidden="true"><i></i></div><small>В списке задач</small></div><span>Менеджер заводит задачу. Программист меняет формулу.</span><b>Задача в очереди. Пока она там, считаем вручную.</b></div>
-<div><div><h3>Один специалист</h3><div class="track" aria-hidden="true"><i></i></div><small>Ждём своей очереди</small></div><span>Штатный ИИ-специалист получает новый прайс и запрос на правку.</span><b>К нему же пришли закупки, бухгалтерия и маркетинг.</b></div>
-<div><div><h3>Сама команда</h3><div class="track" aria-hidden="true"><i></i></div><small>Норма обновлена</small></div><span>Менеджер меняет норму и проверяет знакомый заказ.</span><b>Было 3 палеты. Стало 2. Можно готовить КП.</b></div>
-</div><p>В первых трёх случаях внедрение ИИ зависит от того, когда освободится другой человек. Я учу команду самой строить и менять ИИ-системы. Как с Excel, где сотрудник сам правит формулу.</p>
-</div></section>
-<section id="situations"><div class="wrap"><h2>Где у тебя застревает работа?</h2>
-<div class="split picker"><div class="choices"><button>Клиент уходит, пока мы считаем КП</button><button>Внедрили, а никто не пользуется</button><button>Без меня не решают даже вопрос о скидке</button></div>
-<div><div class="deck" aria-live="polite">
-<article><h3>Откроем последнюю заявку</h3><p>Посмотрим, где менеджер копирует данные вручную и на каком шаге сделка зависает в CRM. Я покажу, как собрать КП из сообщения клиента и прайса.</p><b>Замерим время от заявки до готового КП.</b></article>
-<article><h3>Найдём лишний шаг</h3><p>Попрошу сотрудника провести заказ. Если приходится дважды вводить одно и то же, начнём со связки с привычной CRM.</p><b>Посчитаем заказы, которые команда проводит без повторного ввода.</b></article>
-<article><h3>Сохраним одно решение</h3><p>Ты один раз отвечаешь про скидку. Мы фиксируем правило и исключения прямо по ходу работы. В следующий раз менеджер видит ответ в CRM. Так начинается второй мозг компании.</p><b>Посчитаем повторные вопросы к тебе за неделю.</b></article>
-</div><a class="jump" href="#process">Посмотреть ход разбора ↓</a></div></div></div></section>
-<section id="architecture"><div class="wrap"><h2>Как из заявки получается КП?</h2>
-<p class="lead">Попробуй добавить одну коробку к 48. Потом попроси скидку. В первом случае изменится расчёт, во втором решение примет менеджер.</p>
-<div class="calc split"><div class="controls">
-<label for="qty">Коробки в заказе <output for="qty">48</output></label>
-<input id="qty" type="range" min="1" max="120" value="48">
-<div class="choices" role="group" aria-label="Условия заявки"><button>По прайсу</button><button>Торг и скидка</button><button>Нет адреса</button><button>Ночная разгрузка</button></div>
-<ol class="flow">
-<li><b>Сообщение клиента</b><p id="message">«Нужно <span data-n>48</span> шт. Казань, ул. Складская, 14, дневная доставка»</p></li>
-<li><b>ИИ разбирает параметры</b><p id="fields">48 шт. · Казань, ул. Складская, 14 · дневная доставка</p></li>
-<li><b id="calc-step">Программа считает по прайсу</b><p id="formula">48 делим на 24 и округляем вверх. Получаем 2 палеты. По 12 ед. за палету – 24 ед.</p></li>
-<li><b id="route">Черновик КП на проверке</b><p id="next">Менеджер сверяет количество, адрес, окно доставки и тариф до отправки.</p></li></ol></div>
-<div class="deck" aria-live="polite">
-<article class="estimate"><h3>Коммерческое предложение № 418</h3><p><span id="destination">Казань, ул. Складская, 14</span> · дневная доставка</p><table><tbody><tr><th>Коробки</th><td data-n>48</td></tr><tr><th>Палеты по 24 коробки</th><td data-pallets>2</td></tr><tr><th>Тариф за палету</th><td>12 ед.</td></tr></tbody><tfoot><tr><th>Доставка</th><td id="answer" data-total>24 ед.</td></tr></tfoot></table><b class="ready">Черновик КП на проверке у менеджера</b><small>Учебный тариф, расчёт в условных единицах.</small></article><article class="halt"><small>Заявка № 418 · <span data-n>48</span> шт.</small><h3>Расчёт остановлен · передано менеджеру</h3><p>«Нужно <span data-n>48</span> шт. Казань, ул. Складская, 14, дневная доставка. Сделаешь скидку?»</p><b>Причина остановки</b><p>Клиент просит скидку. В прайсе нет согласованного исключения.</p><b>Следующий шаг</b><p>Менеджер согласует скидку и подтвердит тариф до отправки КП.</p></article><article class="halt"><small>Заявка № 418 · <span data-n>48</span> шт.</small><h3>Расчёт остановлен · передано менеджеру</h3><p>«Нужно <span data-n>48</span> шт. Доставь днём.»</p><b>Причина остановки</b><p>Нет адреса. Нельзя выбрать маршрут и тариф.</p><b>Следующий шаг</b><p>Менеджер уточнит город, улицу и номер дома.</p></article><article class="halt"><small>Заявка № 418 · <span data-n>48</span> шт.</small><h3>Расчёт остановлен · передано менеджеру</h3><p>«Нужно <span data-n>48</span> шт. Казань, ул. Складская, 14. Разгрузка после 22:00.»</p><b>Причина остановки</b><p>Запрошена ночная разгрузка. Обычный тариф действует только днём.</p><b>Следующий шаг</b><p>Менеджер запросит у логиста свободное окно и ночной тариф.</p></article></div></div></div></section>
-<section id="process"><div class="wrap"><h2>Как пройдут наши 20 минут</h2>
-<p>Работаю полностью онлайн. На бесплатном разборе пройдём путь от твоей ситуации до решения, нужен ли здесь ИИ.</p>
-<div class="choices timeline"><button><small>0–2 мин</small><b>Задача</b><span>Выбрали один случай</span></button><button><small>2–9 мин</small><b>Замер</b><span>Есть цифра до старта</span></button><button><small>9–14 мин</small><b>Правила</b><span>Понятно, кто решает</span></button><button><small>14–18 мин</small><b>Формат</b><span>Знаем, кто внедряет</span></button><button><small>18–20 мин</small><b>Решение</b><span>Есть шаг или остановка</span></button></div><div class="conversation"><b id="issue"></b><div class="deck" aria-live="polite"><article><small>0–2 мин · Задача</small><h3>Где застряла работа?</h3><p>Разберём последний случай и назовём сотрудника, который с ним столкнулся.</p></article><article><small>2–9 мин · Замер</small><h3>Что видно по фактам?</h3><p>Сверим показатель с твоими цифрами.</p></article><article><small>9–14 мин · Правила</small><h3>Что можно поручить системе?</h3><p>Отделим повторяемое действие от решения, которое принимает человек.</p></article><article><small>14–18 мин · Формат</small><h3>Кто сможет изменить правило в следующий раз?</h3><p>Если сотрудник готов собирать инструмент, начнём с обучения. Если нужна связка с CRM, вместе разберём один процесс.</p></article><article><small>18–20 мин · Решение</small><h3>Стоит ли идти дальше?</h3><p>Запишем, кто и когда проверит результат и при каком условии остановимся. Если ИИ не нужен, закончим на разборе.</p><a class="jump" href="#contact">Перейти к записи</a></article></div><a href="#situations">Выбрать другую ситуацию</a></div>
-<p id="joint">Если решим продолжить, выберем обучение или совместное внедрение. Во втором случае я вместе с командой встраиваю инструмент в CRM, 1С или мессенджер. Сверяем показатель до и после. Управление остаётся у тебя.</p></div></section>
-<section id="training"><div class="wrap">
-<h2>Обучение команды</h2>
-<p class="lead">Я учу сотрудников самим собирать и дорабатывать ИИ-системы под свои процессы. Если завтра поменяется прайс, отдел продаж сам обновит правило. Ему не придётся ждать подрядчика или места в очереди ИТ-отдела.</p>
-<div class="split learn"><div><h3>Как проходит обучение</h3><p>Берём реальную заявку из отдела. Сотрудник объясняет, как делает расчёт и когда зовёт руководителя. Вместе собираем инструмент с ИИ и проверяем на закрытом заказе. На новых заявках сотрудник уже сам вносит правки.</p></div>
-<div><h3>Что остаётся у компании</h3><p>В отделе есть рабочий инструмент и люди, которые умеют его менять. Тем же способом закупки могут сверять предложения поставщиков, а бухгалтерия – разбирать счета. Когда заказов становится больше, каждый отдел сам убирает лишние ручные шаги.</p></div></div>
-<h3 class="example-title">Попробуй пройти путь сотрудника</h3>
-<div class="split training"><div id="lessons" class="choices "><button>Записать правила</button><button>Собрать инструмент</button><button>Сверить прошлый заказ</button><button>Повторить на следующей заявке</button></div><div class="deck" aria-live="polite"><article><h3>Записать правила</h3><p>На обучении берём прошлый заказ. Для кухонной подсветки по правилу из расчёта нужен один блок питания на каждые 5 м. Длину по уровням уточняет менеджер.</p></article><article><h3>Собрать инструмент</h3><p>Сотрудник связывает поле длины с формулой. Код делит длину на 5 и округляет вверх. Так даже для неполных пяти метров в расчёт попадёт целый блок питания.</p></article><article><h3>Сверить прошлый заказ</h3><p>В архивном черновике КП для кухни на 14,1 м подсветки указаны 3 блока питания. Инструмент делит 14,1 на 5 и округляет 2,82 вверх до 3. Сравниваем с документом.</p><div class="compare"><b>В документе <span id="record">3</span></b><b>Расчёт <span id="computed">3</span></b></div><b id="match">Совпадает</b></article><article><h3>Повторить на следующей заявке</h3><p>Сотрудник вводит в тот же инструмент длину подсветки для следующей кухни. На 15,0 м нужны 3 блока питания. Клиент добавляет полметра. Теперь 15,5 м делим на 5 и округляем 3,1 вверх. Нужны 4 блока питания.</p><div class="compare"><b>15,0 м <span id="before">3 блока питания</span></b><b>15,5 м <span id="after">4 блока питания</span></b></div></article></div></div>
-<hr><h2>Где ещё это пригодится?</h2>
-<div class="routes departments">
-<div><h3>Продажи</h3><span>КП отправили. В CRM нет следующего шага.</span><b>Система находит сделку и предлагает менеджеру назначить звонок.</b></div>
-<div><h3>Скоринг заявок</h3><span>Один клиент указал срок и артикул, второй спросил про ассортимент.</span><b>Система ставит срочный заказ первым, для второго готовит вопрос о товаре.</b></div>
-<div><h3>Бухгалтерия</h3><span>Поставщик прислал счёт. Система сверяет его с заказом.</span><b>Бухгалтер видит номер, дату, сумму и расхождения в реквизитах. Решение об оплате за ним.</b></div>
-<div><h3>Поддержка</h3><span>Сотрудник спрашивает, кто согласует ночную доставку.</span><b>В рабочем чате он получает ответ «Дежурный логист» со ссылкой на пункт «Ночная разгрузка».</b></div>
-</div></div></section>
-<section id="brain"><div class="wrap">
-<h2>Второй мозг компании</h2><p class="lead">Пока скидки помнишь только ты, а об особой отгрузке знает один менеджер, любой выходной может задержать сделку. Я собираю эти решения там, где команда сможет найти их без звонка тебе.</p>
-<div class="split knowledge"><div>
-<h3>Что входит в базу</h3><p>Правила отделов, регламенты, версии прайсов, записи встреч и принятые решения. У каждого ответа виден первоисточник.</p>
-<h3>Как база пополняется</h3><p>Ты один раз отвечаешь на вопрос. По ходу работы фиксируем решение, дату и исключения. Когда правило меняется, обновляем его в одном месте.</p>
-<h3>Как входит в работу новичок</h3><p>Он задаёт вопрос в рабочем чате или CRM, открывает нужный пункт и видит, кто отвечает за исключения. Тебе не приходится заново объяснять весь процесс.</p></div>
-<div class="chat"><h3>Чат отдела продаж</h3><p class="question">Клиент просит привезти после десяти вечера. Дневная скидка останется?</p><p>Нет, скидку нужно согласовать отдельно. Сначала запроси у дежурного логиста свободное окно и ночной тариф.</p>
-<details><summary>Показать источник · Регламент склада</summary><p>Пункт 4 · После 22:00 окно подтверждает логист. Перенос дневной скидки согласует руководитель продаж.</p></details>
-<details><summary>Что запишем после согласования?</summary><p>Номер заказа, кто согласовал скидку и до какой даты она действует. На следующую отгрузку исключение автоматически не переносим.</p></details></div></div>
-<p class="sequence">Обычно запускаем вторым этапом – после того как команда уже собрала первые рабочие инструменты и видит результат.</p>
-<a class="jump" href="#contact">Обсудить на разборе</a></div></section>
 <dialog aria-label="Пример рабочего документа"><button autofocus>Закрыть</button><div></div></dialog>
-<section id="trust"><div class="wrap split">
-<figure><img src="assets/roman.webp" width="900" height="900" decoding="async" loading="lazy" alt="Роман Благов"><figcaption>Роман Благов · Архитектор AI-систем</figcaption></figure>
-<div><h2>Если задачу можно решить обычной формулой в Excel – я так и скажу</h2>
-<p>Я девять месяцев делал электронный журнал для технологов на производстве. В итоге заказчик вернулся к прежним инструментам. Мы не замерили, сколько времени уходило на работу до запуска. И не разобрались, как технолог будет пользоваться журналом каждый день.</p>
-<h3>Теперь до старта я задаю три вопроса</h3><ol><li>Какой показатель меняем?</li><li>Кто ежедневно пользуется системой?</li><li>При каком условии останавливаем работу?</li></ol></div></div></section>
-<section id="faq"><div class="wrap split"><h2>Вопросы и ответы</h2><div><details><summary>Есть смысл приходить, если прошлое внедрение не прижилось?</summary><p>Да. Я попрошу показать, на каком шаге сотрудник возвращается в таблицу или чат. Проверим, чего ему не хватает и где он вводит данные дважды.</p></details><details><summary>Что подготовить к разбору на 20 минут?</summary><p>Один случай и одну цифру. Сколько минут заняло последнее КП, сколько заказов прошло через новую систему за неделю или сколько раз за день команда спросила тебя об одном и том же. Выбери свой пример.</p></details><details><summary>Какие решения остаются у команды?</summary><p>Сотрудник утверждает правила и проверяет результат. Если не хватает данных, клиент торгуется, просит скидку или меняет условия, система останавливает расчёт. Менеджер уточняет детали и решает, что предложить клиенту.</p></details><details><summary>Нужно менять CRM или учётную систему?</summary><p>Нет. Первый шаг я делаю в привычном инструменте команды. Смотрим, где сотрудник получает заявку и где ему удобнее проверить результат.</p></details></div></div></section>
-<section id="contact"><div class="wrap split"><div><h2>С чего начнём у тебя?</h2><p>За 20 минут поймём, что сейчас сильнее всего тормозит твой бизнес и как убрать это узкое место.</p><p>Выберем один показатель на твоих цифрах и обсудим условия дальнейшей работы. Если ИИ сейчас не нужен, я так и скажу.</p></div>
-<div class="actions"><a class="primary" href="https://t.me/neuroblagov_bot?start=razbor_site">Записаться на бесплатный онлайн-разбор (20 мин)<svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
-<small>Бесплатно · онлайн · ответ в течение дня</small>
-<a href="https://t.me/blagov369">Или напиши мне напрямую в Telegram</a></div>
+<section id="architecture"><div class="wrap"><h2>Как из заявки получается КП?</h2>
+<p class="lead">Добавь коробку к 48. Потом проверь, что изменится, если клиент перепутал штуки с коробками.</p>
+<div class="calc split"><div class="controls">
+<div class="live"><label for="qty">Коробки <output for="qty">48</output></label><span id="total" role="status">2 палеты · 24 ед.</span></div>
+<input id="qty" type="range" min="1" max="120" value="48">
+<div class="choices" role="group" aria-label="Условия заявки"><button aria-pressed="true">По прайсу</button><button aria-pressed="false">Конфликт единиц</button><button aria-pressed="false">Торг и скидка</button><button aria-pressed="false">Нет адреса</button><button aria-pressed="false">Ночная разгрузка</button></div>
+<ol class="flow"><li><b>Клиент пишет</b><p id="message">«Плитка Ф-12, 48 коробок. Казань, ул. Складская, 14, дневная доставка»</p></li>
+<li><b>ИИ выделяет поля</b><p id="fields">Ф-12 · 48 коробок · Казань, ул. Складская, 14 · днём</p></li>
+<li><b id="calc-step">Программа сверяет прайс</b><p id="formula">48 делим на 24 и округляем вверх. Две палеты по 12 ед. – 24 ед.</p></li>
+<li><b id="route">Черновик передан на проверку</b><p id="next">Менеджер сверяет фасовку, адрес и тариф до отправки.</p></li></ol></div>
+<div class="deck" aria-live="polite"><article class="estimate"><h3>Коммерческое предложение № 418</h3><p>Казань, ул. Складская, 14 · дневная доставка</p><table><tbody><tr><th>Плитка фасадная · Ф-12</th><td><span data-n>48</span> <span data-box>коробок</span></td></tr>
+<tr><th>Фасовка</th><td>12 шт. в коробке</td></tr>
+<tr><th>Доставка · 24 коробки на палете</th><td data-pallets>2 палеты</td></tr>
+<tr><th>Тариф за палету</th><td>12 ед.</td></tr></tbody>
+<tfoot><tr><th>Итого за доставку</th><td id="answer">24 ед.</td></tr></tfoot></table><b class="ready">Черновик КП на проверке у менеджера</b><small>Учебный тариф в условных единицах. Итог только за доставку.</small></article><article class="halt" hidden><small>Заявка № 418</small><h3>Расчёт остановлен · передано менеджеру</h3><p class="excerpt">В PDF: 576 шт. · В чате: 48 упак. по 10 – 480 шт.</p><b>Причина</b><p>Количество в штуках из PDF не совпадает с количеством в упаковках из чата.</p><b>Следующий шаг</b><p>Менеджер уточнит единицу и количество у клиента. До подтверждения расчёт заблокирован.</p></article>
+<article class="halt" hidden><small>Заявка № 418</small><h3>Расчёт остановлен · передано менеджеру</h3><p class="excerpt"></p><b>Причина</b><p>Клиент просит скидку. В прайсе нет согласованного исключения.</p><b>Следующий шаг</b><p>Менеджер согласует скидку и проверит тариф.</p></article>
+<article class="halt" hidden><small>Заявка № 418</small><h3>Расчёт остановлен · передано менеджеру</h3><p class="excerpt"></p><b>Причина</b><p>Не указан адрес. Нельзя выбрать маршрут.</p><b>Следующий шаг</b><p>Менеджер уточнит город, улицу и номер дома.</p></article>
+<article class="halt" hidden><small>Заявка № 418</small><h3>Расчёт остановлен · передано менеджеру</h3><p class="excerpt"></p><b>Причина</b><p>Клиент просит разгрузку после 22:00. Дневной тариф не подходит.</p><b>Следующий шаг</b><p>Менеджер запросит у логиста свободное окно и ночной тариф.</p></article></div></div></div></section>
+<section id="paths" class="tint"><div class="wrap"><h2>Кто будет менять твою систему, когда я уйду?</h2>
+<p class="lead">Поставщик изменил фасовку. Менеджер уже знает новую норму. Кого он ждёт?</p><div class="routes"><div><h3>Подрядчик</h3><p>Каждую правку нужно заново объяснять внешнему исполнителю.</p><div><div class="track" aria-hidden="true"><i></i></div><small>Ждём согласования</small></div></div>
+<div><h3>ИТ-отдел</h3><p>Сначала программист закончит задачи из своей очереди.</p><div><div class="track" aria-hidden="true"><i></i></div><small>Заявка в очереди</small></div></div>
+<div><h3>Один ИИ-специалист</h3><p>К нему одновременно пришли продажи, склад и бухгалтерия.</p><div><div class="track" aria-hidden="true"><i></i></div><small>Ждём специалиста</small></div></div>
+<div><h3>Своя команда</h3><p>Менеджер меняет норму и проверяет расчёт на знакомом заказе.</p><div><div class="track" aria-hidden="true"><i></i></div><small>Правило обновлено</small></div></div>
+</div></div></section>
+<section id="formats"><div class="wrap"><h2>Два основных направления</h2>
+<div class="roles"><div class="choices" role="group" aria-label="Что даёт ИИ"><button>Собственник</button><button>Руководитель</button><button>Сотрудник</button></div>
+<div class="deck" aria-live="polite"><p>Ты видишь, где остановилась сделка. За ответом про обычную скидку команда больше не звонит тебе.</p><p>В CRM видно, кому обещали перезвонить сегодня и у каких сделок нет следующего шага.</p><p>Сотрудник сверяет реквизиты счёта вместо того, чтобы переписывать их из PDF в таблицу.</p></div></div>
+<div class="offers"><article><h3>Обучение команды и совместное внедрение</h3><p>Я учу сотрудников собирать инструменты на своих задачах. Или вместе встраиваем ИИ в один процесс и сравниваем результат до и после.</p><a href="./training/">Подробнее об обучении</a></article>
+<article><h3>Второй мозг компании</h3><p>Можно запустить после первых систем или сразу, если главное узкое место – всё держится на тебе.</p><a href="./second-brain/">Подробнее о втором мозге</a></article></div></div></section>
+<section id="trust" class="tint"><div class="wrap"><div class="profile"><figure><img src="assets/roman.webp" width="900" height="900" alt="Роман Благов" loading="lazy" decoding="async"><figcaption>Роман Благов · Архитектор AI-систем</figcaption></figure>
+<div><h2>Если задачу можно решить обычной формулой в Excel – я так и скажу</h2><p>Я девять месяцев делал электронный журнал для технологов. В итоге производство вернулось к прежним инструментам. Мы не замерили, сколько времени уходило на работу до запуска, и не выяснили, как технолог будет пользоваться журналом каждый день.</p>
+<div class="tool"><h3>Три вопроса до старта</h3><ol><li>Какой показатель меняем?</li><li>Кто пользуется системой каждый день?</li><li>При каком условии останавливаем работу?</li></ol></div></div></div>
+<div class="measure"><h3>Таблица замера на твоих данных</h3><p>На разборе заполним исходные данные. Результат внесём только после проверки.</p>
+<table><thead><tr><th>Показатель</th><th>Было до старта</th><th>Стало после</th><th>Кто пользуется каждый день</th></tr></thead><tbody><tr><td data-label="Показатель"><span aria-label="Пока не заполнено">–</span></td><td data-label="Было до старта"><span aria-label="Пока не заполнено">–</span></td><td data-label="Стало после"><span aria-label="Пока не заполнено">–</span></td><td data-label="Кто пользуется каждый день"><span aria-label="Пока не заполнено">–</span></td></tr></tbody></table></div>
+<div id="faq" class="split"><h2>Вопросы и ответы</h2><div><details><summary>Нужно ли уметь программировать?</summary><p>Нет. Сотрудник объясняет рабочее правило своими словами. Я показываю, как с ИИ собрать инструмент и проверить его на знакомой задаче.</p></details>
+<details><summary>А если ИИ ошибётся в расчёте и испортит учёт?</summary><p>ИИ может неверно прочитать файл. Поэтому формулы считает программа по твоему прайсу. Если единицы не сходятся, расчёт останавливается. Спорные строки проверяет менеджер до записи в учёт.</p></details>
+<details><summary>Есть смысл приходить, если прошлое внедрение не прижилось?</summary><p>Да. Покажи, на каком шаге сотрудник возвращается в чат или таблицу. Проверим, что приходится делать дважды и как убрать лишний шаг.</p></details>
+<details><summary>Придётся менять CRM, 1С или сокращать людей?</summary><p>Нет. Начнём с одной операции в привычном инструменте. Например, менеджер сможет заняться следующим клиентом, пока программа собирает черновик.</p></details>
+<details><summary>Как защищены данные клиентов и прайсы?</summary><p>На разборе до запуска фиксируем, какие данные можно передавать в систему, кому нужен доступ и какие требования к размещению действуют в твоей компании.</p></details>
+<details><summary>Что подготовить к 20-минутному разбору?</summary><p>Один случай и одну цифру. Например, последнюю заявку и время до отправки КП. Можно показать экран, скрыть имя клиента и не передавать файлы.</p></details>
+</div></div></div></section>
+<section id="process"><div class="wrap">
+<h2>Что успеем за 20 минут</h2>
+<ol class="agenda"><li><b>0–5 мин</b>Покажешь один случай и одну цифру. Имя клиента можно скрыть.</li><li><b>5–15 мин</b>Найдём, где ждёт клиент или сотрудник. Выберем показатель для сравнения.</li><li><b>15–20 мин</b>Решим, что проверить первым. Если ИИ не нужен, я так и скажу.</li></ol>
+<div id="contact" class="split"><h3>С какой задачей разберёмся у тебя?</h3><div class="actions"><a class="primary" href="https://t.me/neuroblagov_bot?start=razbor_site">Записаться на бесплатный онлайн-разбор (20 мин) ↗</a>
+<small>Откроется бот в Telegram · бесплатно · онлайн · ответ в течение дня</small>
+<a href="https://t.me/blagov369">Или напиши мне лично в Telegram, если хочешь сначала обсудить свой файл</a></div></div>
 </div></section></main>
+
 <footer class="wrap">Роман Благов · НЕЙРОБЛАГОВ <a href="#top">Наверх ↑</a></footer>
 </body></html>
