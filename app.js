@@ -4,7 +4,7 @@ const ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
 
 // Inactive panels still participate in grid sizing, including after font changes.
 function switcher(root, update = () => {}) {
-  const section = find(root);
+  const section = typeof root==='string'? find(root):root;
   const buttons = [...section.querySelectorAll('.choices button')];
   const deck = section.querySelector('.deck');
   const panels = [...deck.children];
@@ -43,69 +43,184 @@ switcher('#situations',(i,button)=>{
   questions[i].forEach((text,j)=>panels[j+1].querySelector('p').textContent=text);
   stage(0);
 });
-switcher('#systems .picker');
+document.querySelectorAll('.window').forEach(section=>switcher(section));
 switcher('.training');
+switcher('.roles');
 
 const qty=find('#qty');
 const units=(amount,capacity)=>Math.ceil(amount/capacity);
-function pallets(n) {
-  const count=units(n,24);
-  return count+' '+(count===1?'палета':count<5?'палеты':'палет');
-}
-function calculate() {
-  const n=qty.valueAsNumber, count=units(n,24), rate=12;
+const calc=find('.calc');
+const flow=[...calc.querySelectorAll('.flow li')];
+const stops=[...calc.querySelectorAll('.halt')];
+const destination=find('#destination').textContent;
+const day='дневная доставка';
+const requests=[
+  {address:destination,window:day},
+  {address:destination,window:day,discount:true},
+  {window:day},
+  {address:destination,window:'разгрузка после 22:00'}
+];
+let mode=0;
+function calculate(){
+  const n=qty.valueAsNumber;
+  const {address,window:slot,discount}=requests[mode];
+  const conditions=address?address+(slot===day?', '+day:'. Разгрузка после 22:00.'):'Доставь днём.';
+  const quote=node=>{
+    node.replaceChildren('«Нужно ',node.querySelector('[data-n]'),' шт. '+conditions+(discount?' Сделаешь скидку?':'')+'»');
+  };
+  const fields=[n+' шт.',address||'адрес не указан',slot];
+  if(discount)fields.push('запрос скидки');
   find('output').value=n;
-  document.querySelectorAll('[data-n]').forEach(node=>node.textContent=n);
-  find('#formula').textContent=n+' делим на 24, округляем вверх. Получаем '+count+'. Доставка – '+count+' по '+rate+' ед., итого '+count*rate+' ед.';
+  calc.querySelectorAll('[data-n]').forEach(node=>node.textContent=n);
+  quote(find('#message'));
+  find('#fields').textContent=fields.join(' · ');
+  const stop=stops[mode-1];
+  calc.classList.toggle('stopped',!!stop);
   const answer=find('#answer');
-  const result='КП · Минск · '+pallets(n)+' · '+count*rate+' ед.';
+  const pallets=calc.querySelector('[data-pallets]');
+  if(stop){
+    const [message,reason,action]=stop.querySelectorAll('p');
+    quote(message);
+    find('#calc-step').textContent='Расчёт остановлен';
+    find('#formula').textContent=reason.textContent;
+    find('#route').textContent='Передача менеджеру';
+    find('#next').textContent=action.textContent;
+    pallets.textContent=answer.textContent='';
+    return;
+  }
+  const count=units(n,24), rate=12;
+  const result=count*rate+' ед.';
+  pallets.textContent=count;
+  const noun=count===1?'палету':count<5?'палеты':'палет';
+  find('#calc-step').textContent='Программа считает по прайсу';
+  find('#formula').textContent=n+' делим на 24 и округляем вверх. Получаем '+count+' '+noun+'. По '+rate+' ед. за палету – '+result;
+  find('#route').textContent='Черновик КП на проверке';
+  find('#next').textContent='Менеджер сверяет количество, адрес, окно доставки и тариф до отправки.';
   if(answer.textContent!==result && !reduced.matches)
-    answer.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:280,easing:ease});
+    answer.animate([{opacity:.35,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:280,easing:ease});
   answer.textContent=result;
 }
-const flow=[...document.querySelectorAll('.flow span')];
 function trace(){
   if(reduced.matches) return;
-  document.getAnimations().filter(a=>a.id==='trace').forEach(a=>a.cancel());
-  const nodes=[...flow,find('.branches .active')];
-  nodes.forEach((node,i)=>{
-    node.animate([{boxShadow:'inset 0 0 #ff6b2c'}, {boxShadow:'inset 0 4px #ff6b2c',background:'#ff6b2c44'}, {boxShadow:'inset 0 0 #ff6b2c'}],
-      {id:'trace',delay:i*165,duration:465,easing:'ease-out'});
+  flow.forEach((node,i)=>{
+    node.getAnimations().forEach(a=>a.cancel());
+    node.animate([{backgroundColor:'transparent'},{backgroundColor:'#ff6b2c45'},{backgroundColor:'transparent'}],
+      {id:'trace',delay:i*165,duration:540,easing:'ease-out'});
   });
 }
 qty.oninput=calculate;
 qty.onchange=trace;
-calculate();
-switcher('.calc',i=>{
-  document.querySelectorAll('.branches b').forEach((node,j)=>{
-    node.classList.toggle('active',j===Number(i!==0));
-  });
-  if(find('.calc').classList.contains('interactive')) trace();
+switcher(calc,i=>{
+  mode=i;
+  calculate();
+  if(calc.classList.contains('interactive')) trace();
 });
-const measured=units(14.1,5);
+const powerBlocks=length=>units(length,5);
+const measured=powerBlocks(14.1);
 find('#computed').textContent=measured;
 const matches=Number(find('#record').textContent)===measured;
 find('#match').textContent=matches?'Совпадает':'Расхождение. Сверяем правило с документом.';
-find('#before').textContent=pallets(48);
-find('#after').textContent=pallets(49);
+find('#before').textContent=powerBlocks(15.0)+' блока питания';
+find('#after').textContent=powerBlocks(15.5)+' блока питания';
 
 const dialog=find('dialog');
-if(dialog.showModal){
-  let origin;
-  document.querySelectorAll('.preview').forEach(link=>{
-    link.setAttribute('aria-haspopup','dialog');
-    link.onclick=event=>{
-      event.preventDefault();
-      origin=link;
-      dialog.querySelector('div').replaceChildren(link.querySelector('img').cloneNode());
-      dialog.showModal();
-    };
+document.querySelectorAll('.example').forEach(example=>{
+  const doc=example.querySelector('.document');
+  const summary=example.querySelector('summary');
+  const decision=doc.querySelector('.decision');
+  if(decision){
+    const initial=decision.textContent;
+    doc.onchange=()=>decision.textContent=doc.querySelector('input:not(:checked)')?initial:decision.dataset.done;
+  }
+  doc.querySelectorAll('a[href^="#"]').forEach(link=>link.onclick=e=>{
+    e.preventDefault();
+    const source=doc.querySelector(link.hash);
+    source.open=true;
+    source.querySelector('summary').focus({preventScroll:true});
+    source.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
   });
-  dialog.querySelector('button').onclick=()=>dialog.close();
-  dialog.onclose=()=>origin.focus({preventScroll:true});
-}
+  if(!dialog.showModal)return;
+  const button=document.createElement('button');
+  button.className='preview';
+  button.textContent=summary.textContent;
+  button.setAttribute('aria-haspopup','dialog');
+  button.setAttribute('aria-label',summary.textContent+' '+example.closest('article').querySelector('h3').textContent);
+  example.replaceWith(button);
+  button.onclick=()=>{
+    dialog.querySelector('div').replaceChildren(doc);
+    dialog.setAttribute('aria-label',doc.querySelector('h3').textContent);
+    dialog.showModal();
+    dialog.scrollTop=0;
+    dialog.onclose=()=>button.focus({preventScroll:true});
+  };
+});
+dialog.querySelector('button').onclick=()=>dialog.close();
 
-const replay=find('#replay');
+// Keep target headings clear of the actual header at every zoom level.
+const header=find('#top');
+const root=document.documentElement;
+const menu=find('.mobile-links button');
+const nav=find('#sections');
+const narrow=matchMedia('(max-width: 900px)');
+function setMenu(open){
+  menu.setAttribute('aria-expanded',String(open));
+  nav.hidden=narrow.matches&&!open;
+}
+function adaptMenu(){
+  menu.parentElement.hidden=!narrow.matches;
+  setMenu(false);
+}
+adaptMenu();
+narrow.addEventListener('change',adaptMenu);
+menu.onclick=()=>setMenu(menu.getAttribute('aria-expanded')!=='true');
+header.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('pointerdown',e=>{if(!header.contains(e.target))setMenu(false)});
+document.addEventListener('focusin',e=>{if(!header.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){
+    setMenu(false);
+    menu.focus();
+  }
+});
+const headerSize=()=>root.style.setProperty('--header',header.offsetHeight+'px');
+headerSize();
+new ResizeObserver(headerSize).observe(header);
+let ride=0;
+function cancelRide(){cancelAnimationFrame(ride);ride=0}
+for(const type of ['wheel','touchstart','keydown','pointerdown'])addEventListener(type,cancelRide,{passive:true});
+function visit(target,instant=false){
+  cancelRide();
+  const start=scrollY;
+  const dest=target===header?0:start+target.getBoundingClientRect().top-parseFloat(getComputedStyle(target).scrollMarginTop);
+  const time=performance.now();
+  function frame(now){
+    const p=instant||reduced.matches?1:Math.min(1,(now-time)/410);
+    scrollTo({top:start+(dest-start)*(1-(1-p)**3),behavior:'instant'});
+    if(p<1)ride=requestAnimationFrame(frame);
+    else{
+      ride=0;
+      if(!target.hasAttribute('tabindex'))target.tabIndex=-1;
+      target.focus({preventScroll:true});
+    }
+  }
+  frame(time);
+}
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  if(link.closest('.document'))return;
+  link.addEventListener('click',event=>{
+    if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button)return;
+    const target=document.getElementById(link.hash.slice(1));
+    if(!target)return;
+    event.preventDefault();
+    if(location.hash!==link.hash)history.pushState(null,'',link.hash);
+    visit(target);
+  });
+});
+if(location.hash)addEventListener('load',()=>{
+  const target=document.getElementById(location.hash.slice(1));
+  if(target)visit(target,true);
+},{once:true});
+
 function runPaths(){
   if(reduced.matches) return;
   document.querySelectorAll('.track i').forEach((bar,i)=>{
@@ -117,11 +232,8 @@ function runPaths(){
       {duration:420,delay:650+i*90,fill:'backwards',easing:ease});
   });
 }
-replay.onclick=runPaths;
-replay.hidden=reduced.matches;
 reduced.addEventListener('change',()=>{
-  replay.hidden=reduced.matches;
-  if(reduced.matches) document.getAnimations().forEach(a=>a.cancel());
+  if(reduced.matches) document.getAnimations().filter(a=>!a.animationName).forEach(a=>a.cancel());
 });
 
 if('IntersectionObserver' in window){
@@ -133,13 +245,13 @@ if('IntersectionObserver' in window){
       if(reduced.matches) continue;
       if(el.matches('#paths .routes')) runPaths();
       if(el.matches('.flow')) trace();
-      const stagger=el.matches('.routes,.timeline,.training .choices');
+      const stagger=el.matches('.routes,.timeline,.training .choices,.stages,.windows');
       [...(stagger?el.children:[el])].forEach((item,i)=>item.animate([
         {opacity:.25,transform:'translateY(16px)'},{opacity:1,transform:'none'}
       ],{duration:540,delay:i*65,easing:ease,fill:'backwards'}));
     }
   });
-  document.querySelectorAll('section:not(.hero) h2,.routes,.timeline,.flow,.training .choices,#systems .picker,#contact .actions').forEach(el=>reveal.observe(el));
+  document.querySelectorAll('section:not(.hero) h2,.routes,.timeline,.flow,.training .choices,.stages,.windows,#contact .actions').forEach(el=>reveal.observe(el));
 }
 
 const reading=find('.reading');
@@ -162,74 +274,3 @@ addEventListener('resize',queueProgress);
 document.addEventListener('toggle',queueProgress,true);
 reduced.addEventListener('change',queueProgress);
 updateProgress();
-
-// A single finite wave, then redraw only while the pointer settles.
-function grid(canvas){
-  const ctx=canvas.getContext('2d');
-  if(!ctx) return;
-  const fine=matchMedia('(hover:hover) and (pointer:fine) and (not (any-pointer:coarse))');
-  const enabled=()=>fine.matches&&!reduced.matches&&!document.hidden;
-  const hero=canvas.parentElement;
-  let width,height,lastMove=0,previous=0,frame=0,wave=performance.now(),x=0,y=0,tx=0,ty=0,power=0,target=0;
-  function paint(now){
-    frame=0;
-    const age=now-wave;
-    const moving=enabled();
-    const pulse=moving&&age<1550;
-    const settling=moving && now-lastMove<360;
-    const step=settling?1-Math.exp(-Math.min(now-previous,64)/60):1;
-    previous=now;
-    x+=(tx-x)*step;
-    y+=(ty-y)*step;
-    power+=(target-power)*step;
-    ctx.clearRect(0,0,width,height);
-    for(let b=21;b<height;b+=42){
-      for(let a=21;a<width;a+=42){
-        const dx=x-a,dy=y-b;
-        const pull=moving?power*clamp(1-(dx*dx+dy*dy)/32000)**2:0;
-        const radius=pulse?Math.hypot(a-width*.39,b-height*.3):0;
-        const ring=pulse?clamp(1-Math.abs(radius-age*width/1100)/165)*clamp((1550-age)/350):0;
-        const intensity=Math.max(pull,ring*.75);
-        const angle=intensity*Math.PI/4;
-        const size=3.4+intensity*2;
-        const u=Math.cos(angle)*size,v=Math.sin(angle)*size;
-        const px=a+dx*pull*.14,py=b+dy*pull*.14;
-        ctx.strokeStyle=intensity>.08?'rgba(234,84,20,'+(.22+intensity*.78)+')':'rgba(81,58,37,.28)';
-        ctx.beginPath();
-        ctx.moveTo(px-u,py-v);ctx.lineTo(px+u,py+v);
-        ctx.moveTo(px+v,py-u);ctx.lineTo(px-v,py+u);
-        ctx.stroke();
-      }
-    }
-    if(pulse||settling) wake();
-  }
-  function wake(){
-    if(!frame) frame=requestAnimationFrame(paint);
-  }
-  function resize(){
-    const dpr=Math.min(devicePixelRatio,1.5);
-    width=canvas.clientWidth; height=canvas.clientHeight;
-    canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    wake();
-  }
-  function reset(){
-    wave=-Infinity;
-    target=power=0;
-    cancelAnimationFrame(frame);frame=0;
-    if(!document.hidden) wake();
-  }
-  hero.addEventListener('pointermove',event=>{
-    if(!enabled()||event.pointerType==='touch')return;
-    const rect=canvas.getBoundingClientRect();
-    tx=event.clientX-rect.left;ty=event.clientY-rect.top;
-    if(power===0){x=tx;y=ty}
-    lastMove=performance.now();target=1;wake();
-  },{passive:true});
-  hero.addEventListener('pointerleave',()=>{if(target){lastMove=performance.now();target=0;wake()}});
-  reduced.addEventListener('change',reset);
-  fine.addEventListener('change',reset);
-  document.addEventListener('visibilitychange',reset);
-  new ResizeObserver(resize).observe(canvas);
-}
-grid(find('.hero canvas'));
